@@ -3,7 +3,7 @@ Curso Fundamentos de Programación nueva metodología
 
 ## Árbol del contenido del curso
 
-Fundamentos de Programación (DAA04A) · Ciclo 27-2 · PSeInt y C++ · Versión 01.00, basada en la carta descriptiva 27-2
+Fundamentos de Programación PSeInt y C++ · Versión 01.00
 
 - **[S2]:** sesión en la que se ve el tema. El curso tiene 26; los días de suspensión no se cuentan.
 - **Asterisco (*) al final:** ya se usó en una práctica anterior.
